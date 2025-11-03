@@ -1,0 +1,15 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="My" GeneratedClassName="MySettings" UseMySettingsClassName="true">
+  <Profiles />
+  <Settings>
+    <Setting Name="PedidosOnline_com_dinant_srvbsapdbprd_ZWS_LIBERACIONES" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://srvbsapdbprd.dinant.com:8000/sap/bc/srt/rfc/sap/zws_liberaciones/900/zws_liberaciones/zws_liberaciones</Value>
+    </Setting>
+    <Setting Name="LiberacionesSAP_com_dinant_srvbsdbqas_ZWS_LIBERACIONES" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://srvbsdbqas.dinant.com:8000/sap/bc/srt/rfc/sap/zws_liberaciones/900/zws_liberaciones/zws_liberaciones</Value>
+    </Setting>
+    <Setting Name="LiberacionesSAP_com_dinant_sap_vhdniproci_ZWS_LIBERACIONES" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://vhdniproci.sap.dinant.com:8000/sap/bc/srt/rfc/sap/zws_liberaciones/900/zws_liberaciones/zws_liberaciones</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

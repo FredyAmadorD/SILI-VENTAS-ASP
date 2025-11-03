@@ -1,0 +1,70 @@
+## Visual Studio ##
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Compilación ##
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+*.log
+*.tlog
+*.obj
+*.pch
+*.pdb
+*.cache
+*.ilk
+*.tmp
+*.exe
+*.dll
+*.dbmdl
+*.dbproj.schemaview
+
+## Publicaciones y despliegue ##
+publish/
+*.publish.xml
+*.pubxml
+*.publishproj
+App_Data/*.mdf
+App_Data/*.ldf
+
+## Paquetes NuGet ##
+packages/
+*.nupkg
+# Pero si usas PackageReference (no packages.config), puedes excluir solo el directorio global
+# !packages/build/
+
+## Archivos del sistema ##
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Archivos de configuración local ##
+*.local.json
+*.config.user
+appsettings.Development.json
+
+## Archivos de Resharper y Rider ##
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+## Archivos temporales del IIS Express ##
+.vsconfig
+.aspnet/
+*.vspscc
+*.vssscc
+*.scc
+.vscode/
+
+## Otros ##
+*.bak
+*.Backup
+*.swp
+*.db
+*.sqlite
+*.orig
