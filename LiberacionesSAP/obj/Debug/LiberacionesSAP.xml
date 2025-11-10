@@ -1,0 +1,629 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+LiberacionesSAP
+</name>
+</assembly>
+<members>
+<member name="T:LiberacionesSAP.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:LiberacionesSAP.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:LiberacionesSAP.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.#ctor">
+<remarks/>
+</member>
+<member name="E:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompleted">
+<remarks/>
+</member>
+<member name="E:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSCompleted">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERAR(LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERAR)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARAsync(LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERAR)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARAsync(LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERAR,System.Object)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOS(LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSAsync(LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSAsync(LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS,System.Object)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.sap.vhdniproci.ZWS_LIBERACIONES.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERAR.PUSER">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERADO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERADO.MANDT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERADO.VBELN">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERADO.MESSAGE">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERADO.AUTORIZADO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERADO.LIBERADO">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.MANDT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.KKBER">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.CMGST">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.SBGRP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.CMNGV">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.KNKLI">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.CTLPC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.GRUPP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.CMFRE">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.CMNUP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.VKORG">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.VTWEG">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.SPART">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.VBELN">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.NETWR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.KLIMK">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.NAME1">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.WAERS">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZREV_NIV1">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZREV_NIV2">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZREV_NIV3">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZREV_NIV4">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZREV_NIV5">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZAGOT_FUT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZDOC_VENC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZPRC_VENC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZDEMORA">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZDEMORA_HIGH">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZDIAPROM_COBRO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZZTENIA_AUTH">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.MARCAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.SKFOR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZSTR_A_LIBERAR.ZTERM">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse.PPEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS.PACTION">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS.PPEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOS.PUSER">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOSResponse">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOSResponse.PRESULTADOS">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.sap.vhdniproci.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.#ctor">
+<remarks/>
+</member>
+<member name="E:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSCompleted">
+<remarks/>
+</member>
+<member name="E:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompleted">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOS(LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSAsync(LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSAsync(LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS,System.Object)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERAR(LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERAR)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARAsync(LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERAR)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARAsync(LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERAR,System.Object)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsapdbprd.ZWS_LIBERACIONES.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS.PACTION">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS.PPEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOS.PUSER">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.MANDT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.KKBER">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.CMGST">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.SBGRP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.CMNGV">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.KNKLI">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.CTLPC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.GRUPP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.CMFRE">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.CMNUP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.VKORG">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.VTWEG">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.SPART">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.VBELN">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.NETWR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.KLIMK">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.NAME1">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.WAERS">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZREV_NIV1">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZREV_NIV2">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZREV_NIV3">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZREV_NIV4">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZREV_NIV5">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZAGOT_FUT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZDOC_VENC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZPRC_VENC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZDEMORA">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZDEMORA_HIGH">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZDIAPROM_COBRO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZZTENIA_AUTH">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.MARCAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.SKFOR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERAR.ZTERM">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERADO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERADO.MANDT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERADO.VBELN">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERADO.MESSAGE">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERADO.AUTORIZADO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZSTR_A_LIBERADO.LIBERADO">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOSResponse">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOSResponse.PRESULTADOS">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERAR.PUSER">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse.PPEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsapdbprd.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.#ctor">
+<remarks/>
+</member>
+<member name="E:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSCompleted">
+<remarks/>
+</member>
+<member name="E:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompleted">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOS(LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSAsync(LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_LIBERACION_PEDIDOSAsync(LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS,System.Object)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERAR(LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERAR)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARAsync(LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERAR)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.ZF_SD_XXXX_PEDIDOS_A_LIBERARAsync(LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERAR,System.Object)">
+<remarks/>
+</member>
+<member name="M:LiberacionesSAP.com.dinant.srvbsdbqas.ZWS_LIBERACIONES.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS.PACTION">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS.PPEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOS.PUSER">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.MANDT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.KKBER">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.CMGST">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.SBGRP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.CMNGV">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.KNKLI">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.CTLPC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.GRUPP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.CMFRE">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.CMNUP">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.VKORG">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.VTWEG">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.SPART">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.VBELN">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.NETWR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.KLIMK">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.NAME1">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.WAERS">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZREV_NIV1">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZREV_NIV2">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZREV_NIV3">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZREV_NIV4">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZREV_NIV5">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZAGOT_FUT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZDOC_VENC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZPRC_VENC">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZDEMORA">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZDEMORA_HIGH">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZDIAPROM_COBRO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZZTENIA_AUTH">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.MARCAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.SKFOR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERAR.ZTERM">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERADO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERADO.MANDT">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERADO.VBELN">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERADO.MESSAGE">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERADO.AUTORIZADO">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZSTR_A_LIBERADO.LIBERADO">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOSResponse">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOSResponse.PRESULTADOS">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERAR.PUSER">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse.PPEDIDOS_A_LIBERAR">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_LIBERACION_PEDIDOSCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:LiberacionesSAP.com.dinant.srvbsdbqas.ZF_SD_XXXX_PEDIDOS_A_LIBERARCompletedEventArgs.Result">
+<remarks/>
+</member>
+</members>
+</doc>

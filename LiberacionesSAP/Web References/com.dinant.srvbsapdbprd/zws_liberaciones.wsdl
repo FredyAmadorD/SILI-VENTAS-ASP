@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsoap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:tns="urn:sap-com:document:sap:rfc:functions" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" targetNamespace="urn:sap-com:document:sap:rfc:functions" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:documentation>
+    <sidl:sidl xmlns:sidl="http://www.sap.com/2007/03/sidl" />
+  </wsdl:documentation>
+  <wsp:UsingPolicy wsdl:required="true" />
+  <wsp:Policy wsu:Id="BN__ZWS_LIBERACIONES">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sapattahnd:Enabled xmlns:sapattahnd="http://www.sap.com/710/features/attachment/">false</sapattahnd:Enabled>
+        <saptrnbnd:OptimizedMimeSerialization xmlns:saptrnbnd="http://schemas.xmlsoap.org/ws/2004/09/policy/optimizedmimeserialization" wsp:Optional="true" />
+        <wsaw:UsingAddressing xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" wsp:Optional="true" />
+        <wsp:All xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy">
+          <sp:TransportBinding xmlns:sp="http://docs.oasis-open.org/ws-sx/ws-securitypolicy/200702" xmlns:sapsp="http://www.sap.com/webas/630/soap/features/security/policy" xmlns:wsa="http://www.w3.org/2005/08/addressing" xmlns:wst="http://docs.oasis-open.org/ws-sx/ws-trust/200512" xmlns:wsu="http://schemas.xmlsoap.org/ws/2002/07/utility" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex">
+            <wsp:Policy>
+              <sp:TransportToken>
+                <wsp:Policy>
+                  <sp:HttpsToken>
+                    <wsp:Policy>
+                      <sp:HttpBasicAuthentication />
+                    </wsp:Policy>
+                  </sp:HttpsToken>
+                </wsp:Policy>
+              </sp:TransportToken>
+              <sp:AlgorithmSuite>
+                <wsp:Policy>
+                  <sp:Basic128Rsa15 />
+                </wsp:Policy>
+              </sp:AlgorithmSuite>
+              <sp:Layout>
+                <wsp:Policy>
+                  <sp:Strict />
+                </wsp:Policy>
+              </sp:Layout>
+            </wsp:Policy>
+          </sp:TransportBinding>
+        </wsp:All>
+      </wsp:All>
+      <wsp:All>
+        <sapattahnd:Enabled xmlns:sapattahnd="http://www.sap.com/710/features/attachment/">false</sapattahnd:Enabled>
+        <saptrnbnd:OptimizedXMLTransfer uri="http://xml.sap.com/2006/11/esi/esp/binxml" xmlns:saptrnbnd="http://www.sap.com/webas/710/soap/features/transportbinding/" wsp:Optional="true" />
+        <wsaw:UsingAddressing xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" wsp:Optional="true" />
+        <wsp:All xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy">
+          <sp:TransportBinding xmlns:sp="http://docs.oasis-open.org/ws-sx/ws-securitypolicy/200702" xmlns:sapsp="http://www.sap.com/webas/630/soap/features/security/policy" xmlns:wsa="http://www.w3.org/2005/08/addressing" xmlns:wst="http://docs.oasis-open.org/ws-sx/ws-trust/200512" xmlns:wsu="http://schemas.xmlsoap.org/ws/2002/07/utility" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex">
+            <wsp:Policy>
+              <sp:TransportToken>
+                <wsp:Policy>
+                  <sp:HttpsToken>
+                    <wsp:Policy>
+                      <sp:HttpBasicAuthentication />
+                    </wsp:Policy>
+                  </sp:HttpsToken>
+                </wsp:Policy>
+              </sp:TransportToken>
+              <sp:AlgorithmSuite>
+                <wsp:Policy>
+                  <sp:Basic128Rsa15 />
+                </wsp:Policy>
+              </sp:AlgorithmSuite>
+              <sp:Layout>
+                <wsp:Policy>
+                  <sp:Strict />
+                </wsp:Policy>
+              </sp:Layout>
+            </wsp:Policy>
+          </sp:TransportBinding>
+        </wsp:All>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="BN__ZWS_LIBERACIONES_soap12">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sapattahnd:Enabled xmlns:sapattahnd="http://www.sap.com/710/features/attachment/">false</sapattahnd:Enabled>
+        <saptrnbnd:OptimizedMimeSerialization xmlns:saptrnbnd="http://schemas.xmlsoap.org/ws/2004/09/policy/optimizedmimeserialization" wsp:Optional="true" />
+        <wsaw:UsingAddressing xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" wsp:Optional="true" />
+        <wsp:All xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy">
+          <sp:TransportBinding xmlns:sp="http://docs.oasis-open.org/ws-sx/ws-securitypolicy/200702" xmlns:sapsp="http://www.sap.com/webas/630/soap/features/security/policy" xmlns:wsa="http://www.w3.org/2005/08/addressing" xmlns:wst="http://docs.oasis-open.org/ws-sx/ws-trust/200512" xmlns:wsu="http://schemas.xmlsoap.org/ws/2002/07/utility" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex">
+            <wsp:Policy>
+              <sp:TransportToken>
+                <wsp:Policy>
+                  <sp:HttpsToken>
+                    <wsp:Policy>
+                      <sp:HttpBasicAuthentication />
+                    </wsp:Policy>
+                  </sp:HttpsToken>
+                </wsp:Policy>
+              </sp:TransportToken>
+              <sp:AlgorithmSuite>
+                <wsp:Policy>
+                  <sp:Basic128Rsa15 />
+                </wsp:Policy>
+              </sp:AlgorithmSuite>
+              <sp:Layout>
+                <wsp:Policy>
+                  <sp:Strict />
+                </wsp:Policy>
+              </sp:Layout>
+            </wsp:Policy>
+          </sp:TransportBinding>
+        </wsp:All>
+      </wsp:All>
+      <wsp:All>
+        <sapattahnd:Enabled xmlns:sapattahnd="http://www.sap.com/710/features/attachment/">false</sapattahnd:Enabled>
+        <saptrnbnd:OptimizedXMLTransfer uri="http://xml.sap.com/2006/11/esi/esp/binxml" xmlns:saptrnbnd="http://www.sap.com/webas/710/soap/features/transportbinding/" wsp:Optional="true" />
+        <wsaw:UsingAddressing xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" wsp:Optional="true" />
+        <wsp:All xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy">
+          <sp:TransportBinding xmlns:sp="http://docs.oasis-open.org/ws-sx/ws-securitypolicy/200702" xmlns:sapsp="http://www.sap.com/webas/630/soap/features/security/policy" xmlns:wsa="http://www.w3.org/2005/08/addressing" xmlns:wst="http://docs.oasis-open.org/ws-sx/ws-trust/200512" xmlns:wsu="http://schemas.xmlsoap.org/ws/2002/07/utility" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex">
+            <wsp:Policy>
+              <sp:TransportToken>
+                <wsp:Policy>
+                  <sp:HttpsToken>
+                    <wsp:Policy>
+                      <sp:HttpBasicAuthentication />
+                    </wsp:Policy>
+                  </sp:HttpsToken>
+                </wsp:Policy>
+              </sp:TransportToken>
+              <sp:AlgorithmSuite>
+                <wsp:Policy>
+                  <sp:Basic128Rsa15 />
+                </wsp:Policy>
+              </sp:AlgorithmSuite>
+              <sp:Layout>
+                <wsp:Policy>
+                  <sp:Strict />
+                </wsp:Policy>
+              </sp:Layout>
+            </wsp:Policy>
+          </sp:TransportBinding>
+        </wsp:All>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="IF__ZWS_LIBERACIONES">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <sapsession:Session xmlns:sapsession="http://www.sap.com/webas/630/soap/features/session/">
+          <sapsession:enableSession>false</sapsession:enableSession>
+        </sapsession:Session>
+        <sapcentraladmin:CentralAdministration xmlns:sapcentraladmin="http://www.sap.com/webas/700/soap/features/CentralAdministration/" wsp:Optional="true">
+          <sapcentraladmin:BusinessApplicationID>F4E9D4A3C0721ED8A2D2BA1679DAA0E1</sapcentraladmin:BusinessApplicationID>
+        </sapcentraladmin:CentralAdministration>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="OP__ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <saptrhnw05:required xmlns:saptrhnw05="http://www.sap.com/NW05/soap/features/transaction/">no</saptrhnw05:required>
+        <sapcomhnd:enableCommit xmlns:sapcomhnd="http://www.sap.com/NW05/soap/features/commit/">false</sapcomhnd:enableCommit>
+        <sapblock:enableBlocking xmlns:sapblock="http://www.sap.com/NW05/soap/features/blocking/">true</sapblock:enableBlocking>
+        <saprmnw05:enableWSRM xmlns:saprmnw05="http://www.sap.com/NW05/soap/features/wsrm/">false</saprmnw05:enableWSRM>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsp:Policy wsu:Id="OP__ZF_SD_XXXX_LIBERACION_PEDIDOS">
+    <wsp:ExactlyOne>
+      <wsp:All>
+        <saptrhnw05:required xmlns:saptrhnw05="http://www.sap.com/NW05/soap/features/transaction/">no</saptrhnw05:required>
+        <sapcomhnd:enableCommit xmlns:sapcomhnd="http://www.sap.com/NW05/soap/features/commit/">false</sapcomhnd:enableCommit>
+        <sapblock:enableBlocking xmlns:sapblock="http://www.sap.com/NW05/soap/features/blocking/">true</sapblock:enableBlocking>
+        <saprmnw05:enableWSRM xmlns:saprmnw05="http://www.sap.com/NW05/soap/features/wsrm/">false</saprmnw05:enableWSRM>
+      </wsp:All>
+    </wsp:ExactlyOne>
+  </wsp:Policy>
+  <wsdl:types>
+    <xsd:schema attributeFormDefault="qualified" targetNamespace="urn:sap-com:document:sap:rfc:functions">
+      <xsd:simpleType name="char1">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="1" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char10">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="10" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char12">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="12" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char2">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="2" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char3">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="3" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char35">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="35" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char4">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="4" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="char83">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="83" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="clnt3">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="3" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="cuky5">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="5" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="curr15.2">
+        <xsd:restriction base="xsd:decimal">
+          <xsd:totalDigits value="15" />
+          <xsd:fractionDigits value="2" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="date10">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="10" />
+          <xsd:pattern value="\d\d\d\d-\d\d-\d\d" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="decimal8.0">
+        <xsd:restriction base="xsd:decimal">
+          <xsd:totalDigits value="8" />
+          <xsd:fractionDigits value="0" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:simpleType name="numeric8">
+        <xsd:restriction base="xsd:string">
+          <xsd:maxLength value="8" />
+          <xsd:pattern value="\d*" />
+        </xsd:restriction>
+      </xsd:simpleType>
+      <xsd:complexType name="ZSTR_A_LIBERAR">
+        <xsd:sequence>
+          <xsd:element name="MANDT" type="tns:clnt3" />
+          <xsd:element name="KKBER" type="tns:char4" />
+          <xsd:element name="CMGST" type="tns:char1" />
+          <xsd:element name="SBGRP" type="tns:char3" />
+          <xsd:element name="CMNGV" type="tns:date10" />
+          <xsd:element name="KNKLI" type="tns:char10" />
+          <xsd:element name="CTLPC" type="tns:char3" />
+          <xsd:element name="GRUPP" type="tns:char4" />
+          <xsd:element name="CMFRE" type="tns:date10" />
+          <xsd:element name="CMNUP" type="tns:date10" />
+          <xsd:element name="VKORG" type="tns:char4" />
+          <xsd:element name="VTWEG" type="tns:char2" />
+          <xsd:element name="SPART" type="tns:char2" />
+          <xsd:element name="VBELN" type="tns:char10" />
+          <xsd:element name="NETWR" type="tns:curr15.2" />
+          <xsd:element name="KLIMK" type="tns:curr15.2" />
+          <xsd:element name="NAME1" type="tns:char35" />
+          <xsd:element name="WAERS" type="tns:cuky5" />
+          <xsd:element name="ZZREV_NIV1" type="tns:char1" />
+          <xsd:element name="ZZREV_NIV2" type="tns:char1" />
+          <xsd:element name="ZZREV_NIV3" type="tns:char1" />
+          <xsd:element name="ZZREV_NIV4" type="tns:char1" />
+          <xsd:element name="ZZREV_NIV5" type="tns:char1" />
+          <xsd:element name="ZZAGOT_FUT" type="tns:numeric8" />
+          <xsd:element name="ZZDOC_VENC" type="tns:curr15.2" />
+          <xsd:element name="ZZPRC_VENC" type="tns:numeric8" />
+          <xsd:element name="ZZDEMORA" type="tns:decimal8.0" />
+          <xsd:element name="ZZDEMORA_HIGH" type="tns:decimal8.0" />
+          <xsd:element name="ZZDIAPROM_COBRO" type="tns:decimal8.0" />
+          <xsd:element name="ZZTENIA_AUTH" type="tns:char1" />
+          <xsd:element name="MARCAR" type="tns:char1" />
+          <xsd:element name="SKFOR" type="tns:curr15.2" />
+          <xsd:element name="ZTERM" type="tns:char4" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ZSTR_A_LIBERADO">
+        <xsd:sequence>
+          <xsd:element name="MANDT" type="tns:clnt3" />
+          <xsd:element name="VBELN" type="tns:char10" />
+          <xsd:element name="MESSAGE" type="tns:char83" />
+          <xsd:element name="AUTORIZADO" type="tns:char1" />
+          <xsd:element name="LIBERADO" type="tns:char1" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ZTYPE_A_LIBERAR">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="item" type="tns:ZSTR_A_LIBERAR" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ZTYPE_LIBERADO">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="item" type="tns:ZSTR_A_LIBERADO" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:element name="ZF_SD_XXXX_LIBERACION_PEDIDOS">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="PACTION" type="tns:char10" />
+            <xsd:element name="PPEDIDOS_A_LIBERAR" type="tns:ZTYPE_A_LIBERAR" />
+            <xsd:element name="PUSER" type="tns:char12" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ZF_SD_XXXX_LIBERACION_PEDIDOSResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="PRESULTADOS" type="tns:ZTYPE_LIBERADO" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="PUSER" type="tns:char12" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="PPEDIDOS_A_LIBERAR" type="tns:ZTYPE_A_LIBERAR" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="ZF_SD_XXXX_LIBERACION_PEDIDOS">
+    <wsdl:part name="parameters" element="tns:ZF_SD_XXXX_LIBERACION_PEDIDOS" />
+  </wsdl:message>
+  <wsdl:message name="ZF_SD_XXXX_LIBERACION_PEDIDOSResponse">
+    <wsdl:part name="parameter" element="tns:ZF_SD_XXXX_LIBERACION_PEDIDOSResponse" />
+  </wsdl:message>
+  <wsdl:message name="ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+    <wsdl:part name="parameters" element="tns:ZF_SD_XXXX_PEDIDOS_A_LIBERAR" />
+  </wsdl:message>
+  <wsdl:message name="ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse">
+    <wsdl:part name="parameter" element="tns:ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ZWS_LIBERACIONES">
+    <wsp:Policy>
+      <wsp:PolicyReference URI="#IF__ZWS_LIBERACIONES" />
+    </wsp:Policy>
+    <wsdl:operation name="ZF_SD_XXXX_LIBERACION_PEDIDOS">
+      <wsp:Policy>
+        <wsp:PolicyReference URI="#OP__ZF_SD_XXXX_LIBERACION_PEDIDOS" />
+      </wsp:Policy>
+      <wsdl:input message="tns:ZF_SD_XXXX_LIBERACION_PEDIDOS" />
+      <wsdl:output message="tns:ZF_SD_XXXX_LIBERACION_PEDIDOSResponse" />
+    </wsdl:operation>
+    <wsdl:operation name="ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+      <wsp:Policy>
+        <wsp:PolicyReference URI="#OP__ZF_SD_XXXX_PEDIDOS_A_LIBERAR" />
+      </wsp:Policy>
+      <wsdl:input message="tns:ZF_SD_XXXX_PEDIDOS_A_LIBERAR" />
+      <wsdl:output message="tns:ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ZWS_LIBERACIONES" type="tns:ZWS_LIBERACIONES">
+    <wsp:Policy>
+      <wsp:PolicyReference URI="#BN__ZWS_LIBERACIONES" />
+    </wsp:Policy>
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ZF_SD_XXXX_LIBERACION_PEDIDOS">
+      <soap:operation soapAction="urn:sap-com:document:sap:rfc:functions:ZWS_LIBERACIONES:ZF_SD_XXXX_LIBERACION_PEDIDOSRequest" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+      <soap:operation soapAction="urn:sap-com:document:sap:rfc:functions:ZWS_LIBERACIONES:ZF_SD_XXXX_PEDIDOS_A_LIBERARRequest" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ZWS_LIBERACIONES_soap12" type="tns:ZWS_LIBERACIONES">
+    <wsp:Policy>
+      <wsp:PolicyReference URI="#BN__ZWS_LIBERACIONES_soap12" />
+    </wsp:Policy>
+    <wsoap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="ZF_SD_XXXX_LIBERACION_PEDIDOS">
+      <wsoap12:operation soapAction="urn:sap-com:document:sap:rfc:functions:ZWS_LIBERACIONES:ZF_SD_XXXX_LIBERACION_PEDIDOSRequest" style="document" />
+      <wsdl:input>
+        <wsoap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <wsoap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ZF_SD_XXXX_PEDIDOS_A_LIBERAR">
+      <wsoap12:operation soapAction="urn:sap-com:document:sap:rfc:functions:ZWS_LIBERACIONES:ZF_SD_XXXX_PEDIDOS_A_LIBERARRequest" style="document" />
+      <wsdl:input>
+        <wsoap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <wsoap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ZWS_LIBERACIONES">
+    <wsdl:port name="ZWS_LIBERACIONES" binding="tns:ZWS_LIBERACIONES">
+      <soap:address location="http://srvbsapdbprd.dinant.com:8000/sap/bc/srt/rfc/sap/zws_liberaciones/900/zws_liberaciones/zws_liberaciones" />
+    </wsdl:port>
+    <wsdl:port name="ZWS_LIBERACIONES_soap12" binding="tns:ZWS_LIBERACIONES_soap12">
+      <wsoap12:address location="http://srvbsapdbprd.dinant.com:8000/sap/bc/srt/rfc/sap/zws_liberaciones/900/zws_liberaciones/zws_liberaciones" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

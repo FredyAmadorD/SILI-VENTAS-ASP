@@ -1,0 +1,96 @@
+## =========================
+## ARCHIVOS DE VISUAL STUDIO
+## =========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## =========================
+## BINARIOS Y COMPILADOS
+## =========================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+*.dbmdl
+
+## =========================
+## CONFIGURACIONES LOCALES
+## =========================
+appsettings.Development.json
+*.local.config
+*.local.settings.json
+*.userprefs
+*.vspscc
+*.vssscc
+
+## =========================
+## PUBLICACIÓN Y PAQUETES
+## =========================
+publish/
+*.pubxml
+*.publishproj
+*.Publish.xml
+packages/
+*.nupkg
+project.lock.json
+
+## =========================
+## ARCHIVOS TEMPORALES
+## =========================
+[Tt]emp/
+[Tt]emporary[Aa]spnet[Ff]iles/
+*.tmp
+*.bak
+*.swp
+~$*
+
+## =========================
+## ARCHIVOS DE IIS / SERVIDOR
+## =========================
+*.log
+IISExpress/
+*.vspscc
+*.vssscc
+
+## =========================
+## ARCHIVOS DE SOAP / WSDL
+## =========================
+# Mantén los archivos WSDL y referencias que generen el proxy SOAP
+# pero ignora los binarios generados si son locales.
+Service References/*/Reference.svcmap
+Service References/*/configuration.svcinfo
+Service References/*/configuration91.svcinfo
+Service References/*/Reference.datasvcmap
+*.wsdl.cache
+*.wsdl.cs
+*.wsdl.vb   # Se genera automáticamente si usas “Agregar referencia de servicio”
+*.disco
+*.discomap
+
+## =========================
+## ARCHIVOS DE ENTORNO
+## =========================
+.env
+*.key
+*.pem
+
+## =========================
+## SISTEMAS DE CONTROL DE VERSIONES
+## =========================
+*.orig
+*.rej
+*.bak
+*.tmp
+*.old

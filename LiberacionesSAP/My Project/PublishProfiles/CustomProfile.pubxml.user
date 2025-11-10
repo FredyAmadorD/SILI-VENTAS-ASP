@@ -1,0 +1,1180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>C:\Desarrollo\Proyectos\Liberaciones_SAP\Publicacion</_PublishTargetUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>09/10/2013 16:29:20</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>09/10/2013 16:29:20</publishTime>
+    </File>
+    <File Include="bin/App_global.asax.compiled">
+      <publishTime>05/21/2021 18:00:25</publishTime>
+    </File>
+    <File Include="bin/App_global.asax.dll">
+      <publishTime>05/21/2021 18:00:25</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.dll">
+      <publishTime>10/23/2017 13:15:18</publishTime>
+    </File>
+    <File Include="bin/EntityFramework.SqlServer.dll">
+      <publishTime>10/23/2017 13:15:20</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Helpers.resources.dll">
+      <publishTime>02/01/2018 12:21:06</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Mvc.resources.dll">
+      <publishTime>02/01/2018 12:16:42</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Optimization.resources.dll">
+      <publishTime>02/11/2014 15:28:40</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.Razor.resources.dll">
+      <publishTime>02/01/2018 12:17:04</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.WebPages.Deployment.resources.dll">
+      <publishTime>02/01/2018 12:21:06</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.WebPages.Razor.resources.dll">
+      <publishTime>02/01/2018 12:21:06</publishTime>
+    </File>
+    <File Include="bin/es/System.Web.WebPages.resources.dll">
+      <publishTime>02/01/2018 12:21:06</publishTime>
+    </File>
+    <File Include="bin/LiberacionesSAP.dll">
+      <publishTime>05/21/2021 17:59:45</publishTime>
+    </File>
+    <File Include="bin/LiberacionesSAP.pdb">
+      <publishTime>05/21/2021 17:59:45</publishTime>
+    </File>
+    <File Include="bin/LiberacionesSAP.xml">
+      <publishTime>05/21/2021 17:59:45</publishTime>
+    </File>
+    <File Include="bin/LiberacionesSAP.XmlSerializers.dll">
+      <publishTime>05/21/2021 17:59:46</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>07/25/2012 11:48:56</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>02/18/2018 09:44:54</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe.config">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.rsp">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.exe.config">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/csi.rsp">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>05/24/2018 13:38:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Managed.Core.targets">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.AppContext.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Console.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Diagnostics.StackTrace.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Compression.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.FileSystem.Primitives.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Pipes.AccessControl.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.IO.Pipes.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.AccessControl.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Claims.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Encoding.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.Primitives.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Security.Principal.Windows.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Text.Encoding.CodePages.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.ValueTuple.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.ReaderWriter.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XmlDocument.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Xml.XPath.XDocument.dll">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe.config">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.rsp">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>05/24/2018 13:38:24</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>02/01/2018 12:20:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>02/01/2018 12:16:32</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>02/11/2014 15:26:04</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>02/01/2018 12:16:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>02/01/2018 12:20:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>02/01/2018 12:20:56</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>02/01/2018 12:20:56</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>01/23/2014 13:57:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap-grid.css">
+      <publishTime>05/18/2020 15:32:05</publishTime>
+    </File>
+    <File Include="Content/bootstrap-grid.css.map">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-grid.min.css">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-grid.min.css.map">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-reboot.css">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-reboot.css.map">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-reboot.min.css">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-reboot.min.css.map">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.css.map">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="Content/bootstrap-theme.min.css.map">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap.css.map">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap.min.css.map">
+      <publishTime>05/18/2020 15:32:04</publishTime>
+    </File>
+    <File Include="Content/bootstrap/bootstrap-grid.scss">
+      <publishTime>05/18/2020 15:33:35</publishTime>
+    </File>
+    <File Include="Content/bootstrap/bootstrap-reboot.scss">
+      <publishTime>05/18/2020 15:33:35</publishTime>
+    </File>
+    <File Include="Content/bootstrap/bootstrap.scss">
+      <publishTime>05/18/2020 15:33:35</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_alert.scss">
+      <publishTime>05/18/2020 15:33:35</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_background-variant.scss">
+      <publishTime>05/18/2020 15:33:35</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_badge.scss">
+      <publishTime>05/18/2020 15:33:35</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_border-radius.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_box-shadow.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_breakpoints.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_buttons.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_caret.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_clearfix.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_deprecate.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_float.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_forms.scss">
+      <publishTime>05/18/2020 15:33:34</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_gradients.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_grid-framework.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_grid.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_hover.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_image.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_list-group.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_lists.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_nav-divider.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_pagination.scss">
+      <publishTime>05/18/2020 15:33:33</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_reset-text.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_resize.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_screen-reader.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_size.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_table-row.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_text-emphasis.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_text-hide.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_text-truncate.scss">
+      <publishTime>05/18/2020 15:33:32</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_transition.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/mixins/_visibility.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_align.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_background.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_borders.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_clearfix.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_display.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_embed.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_flex.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_float.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_interactions.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_overflow.scss">
+      <publishTime>05/18/2020 15:33:31</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_position.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_screenreaders.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_shadows.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_sizing.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_spacing.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_stretched-link.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_text.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/utilities/_visibility.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/vendor/_rfs.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_alert.scss">
+      <publishTime>05/18/2020 15:33:30</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_badge.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_breadcrumb.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_button-group.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_buttons.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_card.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_carousel.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_close.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_code.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_custom-forms.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_dropdown.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_forms.scss">
+      <publishTime>05/18/2020 15:33:29</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_functions.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_grid.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_images.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_input-group.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_jumbotron.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_list-group.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_media.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_mixins.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_modal.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_nav.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_navbar.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_pagination.scss">
+      <publishTime>05/18/2020 15:33:28</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_popover.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_print.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_progress.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_reboot.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_root.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_spinners.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_tables.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_toasts.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_tooltip.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_transitions.scss">
+      <publishTime>05/18/2020 15:33:27</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_type.scss">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_utilities.scss">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Content/bootstrap/_variables.scss">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="Content/themes/base/accordion.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/all.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/autocomplete.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/base.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/button.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/core.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/datepicker.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/dialog.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/draggable.css">
+      <publishTime>08/16/2019 09:05:42</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_flat_0_aaaaaa_40x100.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_flat_75_ffffff_40x100.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_55_fbf9ee_1x400.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_65_ffffff_1x400.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_75_dadada_1x400.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_75_e6e6e6_1x400.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_glass_95_fef1ec_1x400.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-bg_highlight-soft_75_cccccc_1x100.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_222222_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_2e83ff_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_444444_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_454545_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_555555_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_777620_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_777777_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_888888_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_cc0000_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_cd0a0a_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/images/ui-icons_ffffff_256x240.png">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/jquery-ui.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/jquery-ui.min.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/menu.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/progressbar.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/resizable.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/selectable.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/selectmenu.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/slider.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/sortable.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/spinner.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/tabs.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/theme.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Content/themes/base/tooltip.css">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="favicon.ico">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.eot">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.svg">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.ttf">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="fonts/glyphicons-halflings-regular.woff2">
+      <publishTime>08/13/2019 10:21:18</publishTime>
+    </File>
+    <File Include="images/Canal_Mayoreo.jpg">
+      <publishTime>05/06/2020 12:13:56</publishTime>
+    </File>
+    <File Include="images/Canal_Otros.jpg">
+      <publishTime>05/07/2020 12:22:06</publishTime>
+    </File>
+    <File Include="images/Canal_Preventa.jpg">
+      <publishTime>05/06/2020 16:53:45</publishTime>
+    </File>
+    <File Include="images/Canal_Super.jpg">
+      <publishTime>05/06/2020 17:08:57</publishTime>
+    </File>
+    <File Include="images/cover4.jpg">
+      <publishTime>09/06/2019 14:55:54</publishTime>
+    </File>
+    <File Include="images/cover4.png">
+      <publishTime>05/15/2020 17:37:37</publishTime>
+    </File>
+    <File Include="images/FondoDinant2.jpg">
+      <publishTime>05/20/2020 15:04:20</publishTime>
+    </File>
+    <File Include="images/FondoDinant3.jpg">
+      <publishTime>05/20/2020 15:18:40</publishTime>
+    </File>
+    <File Include="images/FondoDinant4.jpg">
+      <publishTime>05/20/2020 15:21:47</publishTime>
+    </File>
+    <File Include="images/LogoDinant.png">
+      <publishTime>05/15/2020 17:37:37</publishTime>
+    </File>
+    <File Include="images/logoDinant3.jpg">
+      <publishTime>05/20/2020 13:58:11</publishTime>
+    </File>
+    <File Include="images/Logo_Dinant.png">
+      <publishTime>05/20/2020 00:00:11</publishTime>
+    </File>
+    <File Include="PrecompiledApp.config">
+      <publishTime>05/21/2021 18:00:14</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.bundle.js">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.bundle.js.map">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.bundle.min.js">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.bundle.min.js.map">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.js.map">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js">
+      <publishTime>05/18/2020 15:33:26</publishTime>
+    </File>
+    <File Include="Scripts/bootstrap.min.js.map">
+      <publishTime>05/18/2020 15:33:12</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper-utils.js">
+      <publishTime>05/18/2020 15:32:03</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper-utils.js.map">
+      <publishTime>05/18/2020 15:32:03</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper-utils.min.js">
+      <publishTime>05/18/2020 15:32:03</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper-utils.min.js.map">
+      <publishTime>05/18/2020 15:32:03</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper.js">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper.js.map">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper.min.js">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/esm/popper.min.js.map">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/index.js.flow">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.3.1.js">
+      <publishTime>08/13/2019 10:21:20</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.3.1.min.js">
+      <publishTime>08/13/2019 10:21:20</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.3.1.min.map">
+      <publishTime>08/13/2019 10:21:20</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.3.1.slim.js">
+      <publishTime>08/13/2019 10:21:20</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.3.1.slim.min.js">
+      <publishTime>08/13/2019 10:21:20</publishTime>
+    </File>
+    <File Include="Scripts/jquery-3.3.1.slim.min.map">
+      <publishTime>08/13/2019 10:21:20</publishTime>
+    </File>
+    <File Include="Scripts/jquery-ui-1.12.1.js">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Scripts/jquery-ui-1.12.1.min.js">
+      <publishTime>08/16/2019 09:05:40</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.js">
+      <publishTime>08/13/2019 10:21:26</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.min.js">
+      <publishTime>08/13/2019 10:21:26</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.js">
+      <publishTime>08/13/2019 10:21:26</publishTime>
+    </File>
+    <File Include="Scripts/jquery.validate.unobtrusive.min.js">
+      <publishTime>08/13/2019 10:21:26</publishTime>
+    </File>
+    <File Include="Scripts/modernizr-2.8.3.js">
+      <publishTime>08/13/2019 10:21:24</publishTime>
+    </File>
+    <File Include="Scripts/popper-utils.js">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/popper-utils.js.map">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/popper-utils.min.js">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/popper-utils.min.js.map">
+      <publishTime>05/18/2020 15:32:02</publishTime>
+    </File>
+    <File Include="Scripts/popper.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/popper.js.map">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/popper.min.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/popper.min.js.map">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/README.md">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/spin.js">
+      <publishTime>05/21/2020 09:12:54</publishTime>
+    </File>
+    <File Include="Scripts/src/index.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/methods/defaults.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/methods/destroy.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/methods/disableEventListeners.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/methods/enableEventListeners.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/methods/placements.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/methods/update.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/applyStyle.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/arrow.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/computeStyle.js">
+      <publishTime>05/18/2020 15:32:01</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/flip.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/hide.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/index.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/inner.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/keepTogether.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/offset.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/preventOverflow.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/modifiers/shift.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/clockwise.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/computeAutoPlacement.js">
+      <publishTime>05/18/2020 15:32:00</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/debounce.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/find.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/findCommonOffsetParent.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/findIndex.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getBordersSize.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getBoundaries.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getBoundingClientRect.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getClientRect.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getFixedPositionOffsetParent.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getOffsetParent.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getOffsetRect.js">
+      <publishTime>05/18/2020 15:31:59</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getOffsetRectRelativeToArbitraryNode.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getOppositePlacement.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getOppositeVariation.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getOuterSizes.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getParentNode.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getPopperOffsets.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getReferenceNode.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getReferenceOffsets.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getRoot.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getRoundedOffsets.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getScroll.js">
+      <publishTime>05/18/2020 15:31:58</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getScrollParent.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getStyleComputedProperty.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getSupportedPropertyName.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getViewportOffsetRectRelativeToArtbitraryNode.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getWindow.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/getWindowSizes.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/includeScroll.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/index.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isBrowser.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isFixed.js">
+      <publishTime>05/18/2020 15:31:57</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isFunction.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isIE.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isModifierEnabled.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isModifierRequired.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isNumeric.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/isOffsetContainer.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/removeEventListeners.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/runModifiers.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/setAttributes.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/setStyles.js">
+      <publishTime>05/18/2020 15:31:56</publishTime>
+    </File>
+    <File Include="Scripts/src/utils/setupEventListeners.js">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper-utils.js">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper-utils.js.map">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper-utils.min.js">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper-utils.min.js.map">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper.js">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper.js.flow">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper.js.map">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper.min.js">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="Scripts/umd/popper.min.js.map">
+      <publishTime>05/18/2020 15:31:55</publishTime>
+    </File>
+    <File Include="styles/fontawesome-all.css">
+      <publishTime>09/06/2019 14:57:00</publishTime>
+    </File>
+    <File Include="styles/spin.css">
+      <publishTime>05/21/2020 09:13:20</publishTime>
+    </File>
+    <File Include="styles/style.css">
+      <publishTime>05/20/2020 15:23:31</publishTime>
+    </File>
+    <File Include="Views/Home/About.vbhtml">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="Views/Home/Contact.vbhtml">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="Views/Home/Index.vbhtml">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="Views/LiberarPedidos/PBO_LIBERAR.vbhtml">
+      <publishTime>05/21/2021 17:39:09</publishTime>
+    </File>
+    <File Include="Views/LogIn/Show.vbhtml">
+      <publishTime>05/28/2020 14:01:09</publishTime>
+    </File>
+    <File Include="Views/Menu/Index.vbhtml">
+      <publishTime>05/28/2020 13:57:50</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.vbhtml">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="Views/Shared/Template.vbhtml">
+      <publishTime>08/15/2019 17:57:22</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.vbhtml">
+      <publishTime>05/28/2020 19:11:49</publishTime>
+    </File>
+    <File Include="Views/Web.config">
+      <publishTime>05/10/2020 22:36:41</publishTime>
+    </File>
+    <File Include="Views/_LayoutPage1.vbhtml">
+      <publishTime>05/21/2020 10:18:18</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.vbhtml">
+      <publishTime>08/13/2019 10:20:48</publishTime>
+    </File>
+    <File Include="Web References/com.dinant.srvbsapdbprd/ZF_SD_XXXX_LIBERACION_PEDIDOSResponse1.datasource">
+      <publishTime>05/21/2021 17:57:37</publishTime>
+    </File>
+    <File Include="Web References/com.dinant.srvbsapdbprd/ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse1.datasource">
+      <publishTime>05/21/2021 17:57:37</publishTime>
+    </File>
+    <File Include="Web References/com.dinant.srvbsdbqas/Reference.map">
+      <publishTime>05/21/2021 17:26:53</publishTime>
+    </File>
+    <File Include="Web References/com.dinant.srvbsdbqas/ZF_SD_XXXX_LIBERACION_PEDIDOSResponse.datasource">
+      <publishTime>05/21/2021 17:26:54</publishTime>
+    </File>
+    <File Include="Web References/com.dinant.srvbsdbqas/ZF_SD_XXXX_PEDIDOS_A_LIBERARResponse.datasource">
+      <publishTime>05/21/2021 17:26:54</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>05/21/2021 18:00:13</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.eot">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.svg">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.ttf">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.woff">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-brands-400.woff2">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.eot">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.svg">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.ttf">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.woff">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-regular-400.woff2">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.eot">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.svg">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.ttf">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.woff">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+    <File Include="webfonts/fa-solid-900.woff2">
+      <publishTime>09/06/2019 15:09:26</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
