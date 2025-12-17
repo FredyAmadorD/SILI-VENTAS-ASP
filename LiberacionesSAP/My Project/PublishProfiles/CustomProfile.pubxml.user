@@ -6,7 +6,9 @@ by editing this MSBuild file. In order to learn more about this please visit htt
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <TimeStampOfAssociatedLegacyPublishXmlFile />
-    <_PublishTargetUrl>C:\Desarrollo\Proyectos\Liberaciones_SAP\Publicacion</_PublishTargetUrl>
+    <_PublishTargetUrl>C:\Deploy\LiberacionesSAP</_PublishTargetUrl>
+    <History>False|2025-12-17T19:51:04.4313480Z||;False|2025-12-17T13:41:44.8372851-06:00||;False|2025-12-17T13:39:50.4383770-06:00||;False|2025-12-17T13:37:33.4776952-06:00||;False|2025-12-17T13:35:16.6308201-06:00||;False|2025-12-17T13:33:03.8034179-06:00||;False|2025-12-17T13:32:13.6493077-06:00||;False|2025-12-17T13:30:56.2027960-06:00||;False|2025-12-17T13:24:10.4817884-06:00||;False|2025-12-17T13:21:34.1543956-06:00||;</History>
+    <LastFailureDetails />
   </PropertyGroup>
   <ItemGroup>
     <File Include="bin/Antlr3.Runtime.dll">

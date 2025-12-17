@@ -1,14 +1,24 @@
 ﻿'Imports LiberacionesSAP.com.dinant.srvbsapdbprd es la anterior configuración soap que se conectaba a soap
-Imports LiberacionesSAP.com.dinant.sap.vhdniproci
 Imports System.ComponentModel.DataAnnotations
 Imports System.ComponentModel.DataAnnotations.Schema
 Imports System.Net
+Imports System.Net.Security
+Imports System.Security.Cryptography.X509Certificates
+Imports LiberacionesSAP.com.dinant.sap.vhdniproci
 
 Public Class LiberacionesSAP_Services
     Sub FREE()
         HttpContext.Current.Session("SAPUser") = Nothing
     End Sub
     Function CALL_WS_PEDIDOS_A_LIBERAR(ByVal vCREDENCIALES As Credenciales, ByRef pMSG As String, ByRef pExitoso As Boolean) As List(Of PedidoVenta)
+
+        'ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12
+        'ServicePointManager.ServerCertificateValidationCallback =
+        'Function(sender As Object,
+        '     certificate As X509Certificate,
+        '     chain As X509Chain,
+        '     sslPolicyErrors As SslPolicyErrors) True
+
 
         Dim wsLIBERACIONES As New ZWS_LIBERACIONES
         Dim parameterSAP As New ZF_SD_XXXX_PEDIDOS_A_LIBERAR
