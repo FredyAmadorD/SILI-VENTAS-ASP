@@ -25,7 +25,7 @@ Namespace Controllers
                 model.Cantidad_Mayoreo = listadoPEDIDOS.Where(Function(x) x.VTWEG = "20").Count
                 model.Cantidad_Preventa = listadoPEDIDOS.Where(Function(y) y.VTWEG = "27").Count
                 model.Cantidad_Super = listadoPEDIDOS.Where(Function(z) z.VTWEG = "22" Or z.VTWEG = "28" Or z.VTWEG = "29").Count
-                model.Cantidad_Otros = listadoPEDIDOS.Where(Function(w) w.VTWEG = "21" Or w.VTWEG = "23" Or w.VTWEG = "24" Or w.VTWEG = "25" Or w.VTWEG = "26" Or w.VTWEG = "30" Or w.VTWEG = "95").Count
+                model.Cantidad_Otros = listadoPEDIDOS.Where(Function(w) w.VTWEG = "21" Or w.VTWEG = "23" Or w.VTWEG = "24" Or w.VTWEG = "25" Or w.VTWEG = "26" Or w.VTWEG = "30" Or w.VTWEG = "95" Or w.VTWEG = "70").Count
             End If
             Return View(model)
         End Function
@@ -42,7 +42,7 @@ Namespace Controllers
                 Case "03" ' --> Canal Supermercado
                     intCount = listadoPEDIDOS.Where(Function(z) z.VTWEG = "22" Or z.VTWEG = "28" Or z.VTWEG = "29").Count
                 Case "04" ' --> Otros Canales
-                    intCount = listadoPEDIDOS.Where(Function(w) w.VTWEG = "21" Or w.VTWEG = "23" Or w.VTWEG = "24" Or w.VTWEG = "25" Or w.VTWEG = "26" Or w.VTWEG = "30" Or w.VTWEG = "95").Count
+                    intCount = listadoPEDIDOS.Where(Function(w) w.VTWEG = "21" Or w.VTWEG = "23" Or w.VTWEG = "24" Or w.VTWEG = "25" Or w.VTWEG = "26" Or w.VTWEG = "30" Or w.VTWEG = "95" Or w.VTWEG = "70").Count
             End Select
 
             If (intCount > 0) Then

@@ -19,7 +19,7 @@ Namespace Controllers
                 Case "03" ' --> Canal Supermercado
                     modelFilter = listadoPEDIDOS.Where(Function(z) z.VTWEG = "22" Or z.VTWEG = "28" Or z.VTWEG = "29").ToList.OrderBy(Function(a) a.VBELN).ToList
                 Case "04" ' --> Otros Canales
-                    modelFilter = listadoPEDIDOS.Where(Function(w) w.VTWEG = "21" Or w.VTWEG = "23" Or w.VTWEG = "24" Or w.VTWEG = "25" Or w.VTWEG = "26" Or w.VTWEG = "30" Or w.VTWEG = "95").ToList.OrderBy(Function(a) a.VBELN).ToList
+                    modelFilter = listadoPEDIDOS.Where(Function(w) w.VTWEG = "21" Or w.VTWEG = "23" Or w.VTWEG = "24" Or w.VTWEG = "25" Or w.VTWEG = "26" Or w.VTWEG = "30" Or w.VTWEG = "95" Or w.VTWEG = "70").ToList.OrderBy(Function(a) a.VBELN).ToList
             End Select
 
             Return View(modelFilter)
