@@ -7,7 +7,7 @@ by editing this MSBuild file. In order to learn more about this please visit htt
   <PropertyGroup>
     <TimeStampOfAssociatedLegacyPublishXmlFile />
     <_PublishTargetUrl>C:\Deploy\LiberacionesSAP</_PublishTargetUrl>
-    <History>True|2026-04-04T02:06:29.1149130Z||;True|2026-03-30T10:53:51.0722447-06:00||;True|2026-02-27T14:36:55.6259795-06:00||;True|2026-01-04T14:58:55.1652954-06:00||;True|2026-01-04T14:57:53.9431251-06:00||;False|2026-01-04T14:57:07.5010006-06:00||;False|2026-01-04T14:56:51.7552671-06:00||;False|2026-01-04T14:56:03.1372896-06:00||;False|2025-12-17T13:51:04.4313480-06:00||;False|2025-12-17T13:41:44.8372851-06:00||;False|2025-12-17T13:39:50.4383770-06:00||;False|2025-12-17T13:37:33.4776952-06:00||;False|2025-12-17T13:35:16.6308201-06:00||;False|2025-12-17T13:33:03.8034179-06:00||;False|2025-12-17T13:32:13.6493077-06:00||;False|2025-12-17T13:30:56.2027960-06:00||;False|2025-12-17T13:24:10.4817884-06:00||;False|2025-12-17T13:21:34.1543956-06:00||;</History>
+    <History>True|2026-04-24T16:46:18.2542264Z||;True|2026-04-24T10:30:41.8398900-06:00||;True|2026-04-03T20:06:29.1149130-06:00||;True|2026-03-30T10:53:51.0722447-06:00||;True|2026-02-27T14:36:55.6259795-06:00||;True|2026-01-04T14:58:55.1652954-06:00||;True|2026-01-04T14:57:53.9431251-06:00||;False|2026-01-04T14:57:07.5010006-06:00||;False|2026-01-04T14:56:51.7552671-06:00||;False|2026-01-04T14:56:03.1372896-06:00||;False|2025-12-17T13:51:04.4313480-06:00||;False|2025-12-17T13:41:44.8372851-06:00||;False|2025-12-17T13:39:50.4383770-06:00||;False|2025-12-17T13:37:33.4776952-06:00||;False|2025-12-17T13:35:16.6308201-06:00||;False|2025-12-17T13:33:03.8034179-06:00||;False|2025-12-17T13:32:13.6493077-06:00||;False|2025-12-17T13:30:56.2027960-06:00||;False|2025-12-17T13:24:10.4817884-06:00||;False|2025-12-17T13:21:34.1543956-06:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
   <ItemGroup>
@@ -51,16 +51,16 @@ by editing this MSBuild file. In order to learn more about this please visit htt
       <publishTime>02/01/2018 12:21:06</publishTime>
     </File>
     <File Include="bin/LiberacionesSAP.dll">
-      <publishTime>04/03/2026 20:02:40</publishTime>
+      <publishTime>04/24/2026 10:28:25</publishTime>
     </File>
     <File Include="bin/LiberacionesSAP.pdb">
-      <publishTime>04/03/2026 20:02:40</publishTime>
+      <publishTime>04/24/2026 10:28:25</publishTime>
     </File>
     <File Include="bin/LiberacionesSAP.xml">
-      <publishTime>04/03/2026 20:02:40</publishTime>
+      <publishTime>04/24/2026 10:28:25</publishTime>
     </File>
     <File Include="bin/LiberacionesSAP.XmlSerializers.dll">
-      <publishTime>04/03/2026 20:02:40</publishTime>
+      <publishTime>04/24/2026 10:28:26</publishTime>
     </File>
     <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
       <publishTime>05/24/2018 13:38:22</publishTime>
@@ -1143,7 +1143,7 @@ by editing this MSBuild file. In order to learn more about this please visit htt
       <publishTime>05/21/2021 17:26:56</publishTime>
     </File>
     <File Include="Web.config">
-      <publishTime>04/03/2026 20:06:27</publishTime>
+      <publishTime>04/24/2026 10:46:16</publishTime>
     </File>
     <File Include="webfonts/fa-brands-400.eot">
       <publishTime>09/06/2019 15:09:26</publishTime>
